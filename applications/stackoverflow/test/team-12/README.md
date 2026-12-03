@@ -1,8 +1,8 @@
 # Team 12 · Stack Overflow
 
 - **Team ID:** `12`
-- **Team lead (course roster):** `Vermilion`
-- **Team members:** `Vermilion` (add remaining member names before opening the PR)
+- **组长:** `朱明睿（Vermilion）`
+- **成员及分工:** `董子舒`：req1-3；`朱明睿`：req4-6；`郭跃鹏`：req6-7
 
 ## Test cases
 
