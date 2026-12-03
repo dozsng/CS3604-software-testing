@@ -24,8 +24,8 @@ REQ-6.5 指定 `Save custom filter` 弹窗须提供 `Filter title` 输入和名�
 
 ## 自动化复现
 
-[Playwright 用例](black-box-04.spec.ts) 比较浏览器实际渲染的前景色和背景色，并验证保存和刷新。完成工作台部署后，从仓库根目录运行。
+[Playwright 用例](assets/black-box-04.spec.ts) 比较浏览器实际渲染的前景色和背景色，并验证保存和刷新。完成工作台部署后，从仓库根目录运行。
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/black-box-04.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/black-box-04.spec.ts
 ```

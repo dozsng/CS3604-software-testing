@@ -1,5 +1,5 @@
-import { action, answer, createAnswer, createQuestion, expect, field, login, openQuestion, test } from '../baseline/helpers';
-import { answerBody } from '../baseline/fixtures/data';
+import { action, answer, createAnswer, createQuestion, expect, field, login, openQuestion, test } from '../../baseline/helpers';
+import { answerBody } from '../../baseline/fixtures/data';
 
 test('REQ-4.5: Discard the answer edit summary on cancel', async ({ page, browser }, info) => {
   const title = await createQuestion(browser, info, 'question_creator', 'SO Answer Edit Cancel Summary');

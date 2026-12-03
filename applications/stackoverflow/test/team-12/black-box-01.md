@@ -23,10 +23,10 @@ The [REQ-3.1 baseline](../baseline/REQ-3.1.spec.ts) opens the feed and checks th
 
 ## Automation
 
-Import [black-box-01.spec.ts](black-box-01.spec.ts) from `test/team-12/` as a new test in the official Stack Overflow workbench. With Stack Overflow dependencies and the workbench's Playwright Chromium installed, run from the repository root:
+Import [black-box-01.spec.ts](assets/black-box-01.spec.ts) from `test/team-12/assets/` as a new test in the official Stack Overflow workbench. With Stack Overflow dependencies and the workbench's Playwright Chromium installed, run from the repository root:
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/black-box-01.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/black-box-01.spec.ts
 ```
 
 The case uses a fresh isolated app instance, signs in through the UI, publishes unique test data, and verifies both layout conditions. The official runner produces a failure screenshot and a report on the affected version.

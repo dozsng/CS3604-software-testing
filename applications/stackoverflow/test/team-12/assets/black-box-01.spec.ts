@@ -1,4 +1,4 @@
-import { action, expect, field, login, mainNav, region, test, titleFor } from '../baseline/helpers';
+import { action, expect, field, login, mainNav, region, test, titleFor } from '../../baseline/helpers';
 
 test('BB-01: Long unbroken question excerpt stays within the Questions feed', async ({ page }, info) => {
   await page.setViewportSize({ width: 1440, height: 900 });

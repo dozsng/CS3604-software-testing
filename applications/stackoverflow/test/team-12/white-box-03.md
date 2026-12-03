@@ -19,10 +19,10 @@ The [REQ-3.4 baseline](../baseline/REQ-3.4.spec.ts) verifies that saving an edit
 
 ## Automation
 
-Import [white-box-03.spec.ts](white-box-03.spec.ts) as a new test in the Stack Overflow workbench, or run this command from the repository root with the application and workbench dependencies installed.
+Import [white-box-03.spec.ts](assets/white-box-03.spec.ts) as a new test in the Stack Overflow workbench, or run this command from the repository root with the application and workbench dependencies installed.
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/white-box-03.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/white-box-03.spec.ts
 ```
 
 The test checks that both revisions exist and the older option is selected before checking the four editor outputs.

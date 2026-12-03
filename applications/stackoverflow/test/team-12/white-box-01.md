@@ -28,10 +28,10 @@ The test combines backticks with two Python exponentiation operators. A plain in
 
 ## Automation
 
-Import [the Playwright test](white-box-01.spec.ts) from `test/team-12/` as a new test in the Stack Overflow workbench. The same test can be run from the repository root after installing the app dependencies and Playwright Chromium as described in the [workbench setup guide](../../../../tools/whitebox-demo/DEPLOYMENT.md).
+Import [the Playwright test](assets/white-box-01.spec.ts) from `test/team-12/assets/` as a new test in the Stack Overflow workbench. The same test can be run from the repository root after installing the app dependencies and Playwright Chromium as described in the [workbench setup guide](../../../../tools/whitebox-demo/DEPLOYMENT.md).
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/white-box-01.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/white-box-01.spec.ts
 ```
 
 The runner starts an isolated instance and the test uses the seeded course account. Soft assertions check the exact code text in both Preview and the published Question post within the same run. On the affected version both assertions fail with `2 3 2`, while the plain code span and standalone bold controls pass.

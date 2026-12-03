@@ -1,5 +1,5 @@
-import { action, expect, field, login, post, region, test, titleFor } from '../baseline/helpers';
-import { body } from '../baseline/fixtures/data';
+import { action, expect, field, login, post, region, test, titleFor } from '../../baseline/helpers';
+import { body } from '../../baseline/fixtures/data';
 
 test('BB-02: Saving an unchanged question does not create a revision', async ({ page }, info) => {
   const title = titleFor(info, 'How should a retry budget include timeouts?');

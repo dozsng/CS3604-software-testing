@@ -1,4 +1,4 @@
-import { action, expect, field, login, mainNav, region, test, titleFor } from '../baseline/helpers';
+import { action, expect, field, login, mainNav, region, test, titleFor } from '../../baseline/helpers';
 
 // requirement: REQ-6.5
 test('REQ-6.5: Show the Save filter label before hover', async ({ page }, info) => {

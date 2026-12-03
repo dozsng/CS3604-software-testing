@@ -18,10 +18,10 @@ In [`backend/src/api/register.ts`](../../backend/src/api/register.ts), the creat
 
 ## Automation
 
-Import [white-box-02.spec.ts](white-box-02.spec.ts) as a new test in the Stack Overflow workbench. With the application and workbench dependencies installed, run this command from the repository root.
+Import [white-box-02.spec.ts](assets/white-box-02.spec.ts) as a new test in the Stack Overflow workbench. With the application and workbench dependencies installed, run this command from the repository root.
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/register.ts --new-test test/team-12/white-box-02.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/register.ts --new-test test/team-12/assets/white-box-02.spec.ts
 ```
 
 The test creates the question through the UI, checks the initial tag, clears it through the editor, and navigates back to the question to check the persisted result.

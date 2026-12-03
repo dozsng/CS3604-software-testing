@@ -1,5 +1,5 @@
-import { action, createQuestion, expect, field, login, openQuestion, post, region, test } from '../baseline/helpers';
-import { body } from '../baseline/fixtures/data';
+import { action, createQuestion, expect, field, login, openQuestion, post, region, test } from '../../baseline/helpers';
+import { body } from '../../baseline/fixtures/data';
 
 test('WB-03: Selecting an older question revision loads that revision in the editor', async ({ page, browser }, info) => {
   const title = await createQuestion(browser, info, 'question_editor', 'How do retries share a timeout budget?');

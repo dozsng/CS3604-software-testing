@@ -1,4 +1,4 @@
-import { comment, createQuestion, expect, login, openQuestion, post, publishComment, test } from '../baseline/helpers';
+import { comment, createQuestion, expect, login, openQuestion, post, publishComment, test } from '../../baseline/helpers';
 import type { Locator } from '@playwright/test';
 
 async function hasClippedText(element: Locator) {

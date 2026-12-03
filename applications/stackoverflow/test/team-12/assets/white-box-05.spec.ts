@@ -1,7 +1,7 @@
 import {
   action, answer, comment, createAnswer, createQuestion, expect, login,
   openQuestion, post, publishComment, test,
-} from '../baseline/helpers';
+} from '../../baseline/helpers';
 
 // requirement: REQ-5.5
 test('Team 12 REQ-5.5 removes an own answer comment immediately', async ({ page, browser }, info) => {

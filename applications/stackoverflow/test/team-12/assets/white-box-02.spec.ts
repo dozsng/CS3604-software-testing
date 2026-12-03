@@ -1,5 +1,5 @@
-import { action, expect, field, login, post, region, test, titleFor } from '../baseline/helpers';
-import { body } from '../baseline/fixtures/data';
+import { action, expect, field, login, post, region, test, titleFor } from '../../baseline/helpers';
+import { body } from '../../baseline/fixtures/data';
 
 test('WB-02: Editing a question cannot remove its final tag', async ({ page }, info) => {
   const title = titleFor(info, 'How do I measure the total duration of retries?');

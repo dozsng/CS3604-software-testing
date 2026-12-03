@@ -19,10 +19,10 @@ The [REQ-3.4 baseline](../baseline/REQ-3.4.spec.ts) saves changed content and ve
 
 ## Automation
 
-Import [black-box-02.spec.ts](black-box-02.spec.ts) as a new test in the Stack Overflow workbench, or run the command below from the repository root with the app and workbench dependencies installed.
+Import [black-box-02.spec.ts](assets/black-box-02.spec.ts) as a new test in the Stack Overflow workbench, or run the command below from the repository root with the app and workbench dependencies installed.
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/register.ts --new-test test/team-12/black-box-02.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/register.ts --new-test test/team-12/assets/black-box-02.spec.ts
 ```
 
 The test checks the empty Timeline before saving, then checks it again after saving unchanged fields. The runner records the assertion result and a screenshot.

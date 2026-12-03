@@ -29,10 +29,10 @@
 
 ## 自动化复现
 
-依赖 Stack Overflow 应用、白盒工作台和可运行的 Playwright Chromium。完成工作台部署后，从仓库根目录执行以下命令。复现时末尾的摘要断言会失败，工作台报告会记录该字段的实际值。 [部署指南](../../../../tools/whitebox-demo/DEPLOYMENT.md) [Playwright 用例](white-box-04.spec.ts)
+依赖 Stack Overflow 应用、白盒工作台和可运行的 Playwright Chromium。完成工作台部署后，从仓库根目录执行以下命令。复现时末尾的摘要断言会失败，工作台报告会记录该字段的实际值。 [部署指南](../../../../tools/whitebox-demo/DEPLOYMENT.md) [Playwright 用例](assets/white-box-04.spec.ts)
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/white-box-04.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/white-box-04.spec.ts
 ```
 
 同一批工作台评测中，基线 `Cancel answer edit` 通过，新用例在重新打开后的摘要断言失败。两个用例均生成覆盖结果。

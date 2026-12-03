@@ -23,8 +23,8 @@ REQ-5.2 要求问题的 `Comments` 区域显示提交的评论正文、署名和
 
 ## 自动化复现
 
-[Playwright 用例](black-box-03.spec.ts) 通过评论文本的屏幕位置和命中元素检测遮挡，分别验证提交后和刷新后的结果。完成工作台部署后，从仓库根目录运行。
+[Playwright 用例](assets/black-box-03.spec.ts) 通过评论文本的屏幕位置和命中元素检测遮挡，分别验证提交后和刷新后的结果。完成工作台部署后，从仓库根目录运行。
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/black-box-03.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/assets/black-box-03.spec.ts
 ```

@@ -1,4 +1,4 @@
-import { action, expect, field, login, post, region, test, titleFor } from '../baseline/helpers';
+import { action, expect, field, login, post, region, test, titleFor } from '../../baseline/helpers';
 
 test('WB-01: Preserve Python exponentiation operators in inline code', async ({ page }, info) => {
   const expression = '2 ** 3 ** 2';

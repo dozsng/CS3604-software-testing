@@ -34,10 +34,10 @@
 
 ## 自动化证据
 
-[Playwright 用例](white-box-05.spec.ts) 复用课程基线中的 UI 辅助函数。需要 Stack Overflow 的 npm 依赖、白盒工作台依赖和工作台可用的 Playwright Chromium。从仓库根目录运行以下命令，或在工作台选择同名用例作为新增用例运行。
+[Playwright 用例](assets/white-box-05.spec.ts) 复用课程基线中的 UI 辅助函数。需要 Stack Overflow 的 npm 依赖、白盒工作台依赖和工作台可用的 Playwright Chromium。从仓库根目录运行以下命令，或在工作台选择同名用例作为新增用例运行。
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/state.ts --source frontend/src/App.tsx --new-test test/team-12/white-box-05.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source backend/src/api/state.ts --source frontend/src/App.tsx --new-test test/team-12/assets/white-box-05.spec.ts
 ```
 
 同批工作台评测中，删除问题评论的基线通过。新增用例确认父级回答和问题评论仍可见，对目标评论的两次断言均失败。两个用例均生成覆盖结果。
