@@ -6,7 +6,7 @@
 
 ## Test cases
 
-All 9 fault-revealing test cases below target independent UI/backend defects in `applications/stackoverflow` without modifying application source code or baseline tests.
+All 11 fault-revealing test cases below target independent UI/backend defects in `applications/stackoverflow` without modifying application source code or baseline tests.
 
 | ID | Method | Requirement | Reproduction Doc | Playwright Script |
 | --- | --- | --- | --- | --- |
@@ -19,5 +19,7 @@ All 9 fault-revealing test cases below target independent UI/backend defects in 
 | BB-02 | Black-box | REQ-3.4 | [Saving an unchanged question creates a revision](black-box-02.md) | [black-box-02.spec.ts](assets/black-box-02.spec.ts) |
 | BB-03 | Black-box | REQ-5.2 | [评论中的长请求 ID 被右栏遮住](black-box-03.md) | [black-box-03.spec.ts](assets/black-box-03.spec.ts) |
 | BB-04 | Black-box | REQ-6.5 | [保存筛选器按钮在普通状态下看不到文字](black-box-04.md) | [black-box-04.spec.ts](assets/black-box-04.spec.ts) |
+| BB-05 | Black-box | REQ-7.3 | [未登录时无法打开徽章目录](black-box-05.md) | [black-box-05.spec.ts](assets/black-box-05.spec.ts) |
+| BB-06 | Black-box | REQ-6.5 | [离开 Questions 页后无法从 Saved filters 恢复筛选条件](black-box-06.md) | [black-box-06.spec.ts](assets/black-box-06.spec.ts) |
 
 Each case uses isolated test data via the UI and can be imported as a new test in the Stack Overflow workbench or run via the CLI command documented in each Markdown file. See the [workbench deployment guide](../../../../tools/whitebox-demo/DEPLOYMENT.md) for setup details.
