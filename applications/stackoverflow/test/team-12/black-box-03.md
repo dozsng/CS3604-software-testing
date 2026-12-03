@@ -1,4 +1,4 @@
-# REQ-5.2 评论中的长请求 ID 被右栏遮住
+# BB-03 · REQ-5.2 评论中的长请求 ID 被右栏遮住
 
 ## 测试方法与设计依据
 
@@ -19,12 +19,12 @@ REQ-5.2 要求问题的 `Comments` 区域显示提交的评论正文、署名和
 ## 预期与实际
 
 - **预期**　提交后及刷新后，评论正文都能完整阅读，包括请求 ID 的末尾。
-- **实际**　普通句子可读。连续 ID 所在行超出评论区约 151 px，右栏遮住其尾部，刷新后仍可见同样的遮挡。 [复现截图](assets/req5-2-comment-text-clipped.png)
+- **实际**　普通句子可读。连续 ID 所在行超出评论区约 151 px，右栏遮住其尾部，刷新后仍可见同样的遮挡。 [复现截图](assets/black-box-03-comment-text-clipped.png)
 
 ## 自动化复现
 
-[Playwright 用例](req5-2-comment-text-clipped.spec.ts) 通过评论文本的屏幕位置和命中元素检测遮挡，分别验证提交后和刷新后的结果。完成工作台部署后，从仓库根目录运行。
+[Playwright 用例](black-box-03.spec.ts) 通过评论文本的屏幕位置和命中元素检测遮挡，分别验证提交后和刷新后的结果。完成工作台部署后，从仓库根目录运行。
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/req5-2-comment-text-clipped.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/black-box-03.spec.ts
 ```

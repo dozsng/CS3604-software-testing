@@ -1,4 +1,4 @@
-# REQ-6.5 保存筛选器按钮在普通状态下看不到文字
+# BB-04 · REQ-6.5 保存筛选器按钮在普通状态下看不到文字
 
 ## 测试方法与设计依据
 
@@ -20,12 +20,12 @@ REQ-6.5 指定 `Save custom filter` 弹窗须提供 `Filter title` 输入和名�
 ## 预期与实际
 
 - **预期**　鼠标未悬停时，用户能够读到 `Save filter` 按钮标签；保存后可在 `Saved filters` 找到该项。
-- **实际**　普通状态下文字和背景都是 `rgb(255, 255, 255)`，视觉上只有空白按钮。悬停后背景变为 `rgb(0, 116, 204)`，标签可读。点击可以保存，刷新后条目仍存在。 [普通状态截图](assets/req6-5-save-filter-idle.png) · [悬停状态截图](assets/req6-5-save-filter-hover.png)
+- **实际**　普通状态下文字和背景都是 `rgb(255, 255, 255)`，视觉上只有空白按钮。悬停后背景变为 `rgb(0, 116, 204)`，标签可读。点击可以保存，刷新后条目仍存在。 [普通状态截图](assets/black-box-04-save-filter-idle.png) · [悬停状态截图](assets/black-box-04-save-filter-hover.png)
 
 ## 自动化复现
 
-[Playwright 用例](req6-5-save-filter-label.spec.ts) 比较浏览器实际渲染的前景色和背景色，并验证保存和刷新。完成工作台部署后，从仓库根目录运行。
+[Playwright 用例](black-box-04.spec.ts) 比较浏览器实际渲染的前景色和背景色，并验证保存和刷新。完成工作台部署后，从仓库根目录运行。
 
 ```powershell
-node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/req6-5-save-filter-label.spec.ts
+node tools/whitebox-demo/cli.mjs run --app stackoverflow --source frontend/src/App.tsx --new-test test/team-12/black-box-04.spec.ts
 ```
